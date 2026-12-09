@@ -16,6 +16,7 @@ Liwuwut is being defined as a configurable rental marketplace and rental-operati
 - [Initial business rules](docs/BUSINESS_RULES.md)
 - [Discovery-first roadmap](docs/ROADMAP.md)
 - [Ethiopia rental market scan](docs/ETHIOPIA_MARKET_RESEARCH.md)
+- [Core user journeys](docs/CORE_USER_JOURNEYS.md)
 
 ## Core principles
 
